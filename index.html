@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Digit report compared to Acko</title>
+<meta name="claude:search" content="A comparison dashboard of Digit Insurance (godigit.com) against Acko (acko.com) built from Ahrefs Site Explorer data dated 11 Dec 2026. Covers AI and LLM visibility, organic traffic, search intent, backlinks, paid search, engagement and a prioritised action plan. Looks like an SEO audit or competitor benchmark report.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>📊</text></svg>">
+<style>
+:root{--bg:#f6f5f1;--card:#fff;--ink:#1c1b19;--mute:#6b675f;--line:#e4e1d8;--dg:#d98a00;--ac:#5b3fd0;--good:#1b7f4b;--bad:#b3341f;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15140f;--card:#201f19;--ink:#f1efe8;--mute:#a09b8f;--line:#35332a;--dg:#f2b233;--ac:#9a85f5;--good:#5fd08e;--bad:#ff8a73;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#15140f;--card:#201f19;--ink:#f1efe8;--mute:#a09b8f;--line:#35332a;--dg:#f2b233;--ac:#9a85f5;--good:#5fd08e;--bad:#ff8a73;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Segoe UI",system-ui,-apple-system,sans-serif}
+main{max-width:1040px;margin:0 auto;padding:20px 16px 64px}
+h1{font-family:Georgia,"Times New Roman",serif;font-size:clamp(28px,5vw,44px);line-height:1.1;margin:8px 0 10px;max-width:22ch}
+h2{font-family:Georgia,serif;font-size:26px;margin:0 0 4px}
+.sub{color:var(--mute);max-width:70ch;margin:0 0 14px}
+section{margin-top:44px}
+.key{display:flex;gap:16px;align-items:center;font-size:14px;margin:6px 0 14px}
+.dot{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:6px;vertical-align:-1px}
+.dg{background:var(--dg)}.ac{background:var(--ac)}
+.grid{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px}
+.card h3{margin:0 0 2px;font-size:15px}
+.big{font-size:30px;font-weight:700;line-height:1.1}
+.note{font-size:13px;color:var(--mute)}
+.row{margin:11px 0}
+.row .lbl{display:flex;justify-content:space-between;font-size:13.5px;margin-bottom:3px}
+.bar{height:9px;border-radius:5px;background:var(--line);overflow:hidden;margin-bottom:3px}
+.bar i{display:block;height:100%}
+.verdict{border-left:4px solid var(--dg);background:var(--card);padding:12px 16px;border-radius:0 10px 10px 0;margin-top:14px}
+.verdict b{display:block;margin-bottom:2px}
+.win{color:var(--good);font-weight:600}.lose{color:var(--bad);font-weight:600}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;min-width:560px;font-size:14.5px}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:600;color:var(--mute);font-size:13px}
+td.n{text-align:right;font-variant-numeric:tabular-nums}
+.pri{display:inline-block;padding:1px 8px;border-radius:9px;font-size:12px;font-weight:600;color:#fff}
+.p1{background:var(--bad)}.p2{background:#b87400}.p3{background:var(--good)}
+.hero{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));margin-top:18px}
+.hero .card .big{font-size:26px}
+footer{margin-top:50px;font-size:13px;color:var(--mute);border-top:1px solid var(--line);padding-top:14px}
+.tag{font-size:12.5px;color:var(--mute)}
+</style>
+</head>
+<body>
+<main>
+<p class="tag">Digit SEO team · Internal competitive read vs Acko · Ahrefs Site Explorer, 11 Dec 2026 (change = last month). Directional, validate against GSC and GA4 before budget decisions.</p>
+<h1>Digit report compared to Acko</h1>
+<p class="sub">Short read: we win on AI citations, ranking breadth and link-domain quality, and we are losing less than Acko is. We are still a brand-led site (about 75% of organic traffic is branded vs 67% for Acko), our non-brand yield per keyword is half of Acko's, and the last month's visit growth looks paid-led. Below is the diagnosis per area and what I would run.</p>
+<div class="key"><span><i class="dot dg"></i>Digit (godigit.com)</span><span><i class="dot ac"></i>Acko (acko.com)</span></div>
+
+<div class="hero" id="hero"></div>
+
+<section id="ai">
+<h2>1. AI and LLM visibility</h2>
+<p class="sub">Prompts where the domain is cited, monthly volume. Digit cites across 4.2K pages, Acko 1.7K.</p>
+<div class="grid"><div class="card" id="aiTotal"></div><div class="card" id="aiPlat"></div></div>
+<div class="verdict"><b>Read</b>
+We are cited roughly 2.2x more than Acko (34.6K vs 15.6K) and net positive (+2.4K vs −726). Gains came from ChatGPT (+770), Perplexity (+589) and Gemini (+292). The leak is Google AI Mode: −869 prompts and −409 pages, our single biggest negative. Acko lost 744 there too, so this looks like an AI Mode volatility event and not only our problem.
+<br><br><b>Diagnosis</b>
+AI Mode losses on a page-level drop (−409) usually mean lost passage eligibility, not lost rankings. Two things to check: (1) our WAF is returning 403 to Ahrefs, so confirm in server logs that Googlebot, Google-Extended, OAI-SearchBot, PerplexityBot and ClaudeBot get 200s; (2) whether the lost pages are ones whose answer sits below long intros or inside tabs and accordions.
+<br><br><b>Plays</b>
+Put a 40-60 word direct answer under each H1/H2 on top-cited pages, add comparison tables (third party vs comprehensive, zero dep vs standard, IDV factors) and keep FAQ and Article schema valid. Publish dated, sourced facts (CSR, garage counts, TAT) that models can quote. Build a fixed prompt set of 200 queries across car, bike, health, term and track citation share weekly against Acko.</div>
+</section>
+
+<section id="org">
+<h2>2. Organic search and rankings</h2>
+<p class="sub">Ahrefs intent labels overlap (a keyword can be informational and commercial), so do not sum the intent rows.</p>
+<div class="grid"><div class="card" id="orgBars"></div><div class="card" id="intent"></div></div>
+<div class="verdict"><b>Read</b>
+Digit has 30K keywords with 15.2K in the top 3, yet 476K traffic against Acko's 658K. Brand is the explanation: branded traffic is 356.5K of 476.4K (75%), non-branded only 119.9K from 18.7K keywords, about 6.4 visits per keyword vs Acko's 14.5 (215.5K from 14.9K). Our non-brand keywords are numerous but low-volume or low-CTR.
+<br>Momentum favors us: organic −31.6K (−6%) vs Acko −143K (−18%). Acko's transactional traffic fell 138.9K while commercial grew +48.4K; ours fell −38.1K transactional and −7.3K commercial. Acko is moving mix toward commercial, we are flat.
+<br><br><b>Diagnosis</b>
+A top-3 count this high with this traffic suggests many top-3 positions are brand variants (customer care, claim, renewal, login) and long-tail queries. Branded traffic −38K can be brand demand, seasonality or AI Overviews absorbing brand clicks; split it in GSC by query before calling it a loss. Navigational traffic at 221K vs 366K also says Acko simply has more brand demand, which SEO cannot close alone.
+<br><br><b>Plays</b>
+Non-brand: build head-term hubs (car insurance, bike insurance, health insurance, term insurance) with scalable child templates: car model, city, RTO code, insurer-plan pages. Commercial: add comparison and "best plan" pages with fresh premium data. Transactional: pull position 4-10 quote and renew pages and fix title, snippet and internal link equity first, as that is the cheapest traffic. Find the 402 lost top-3 keywords (Ahrefs position history) and refresh decayed URLs this sprint.</div>
+</section>
+
+<section id="pages">
+<h2>3. Page and content health</h2>
+<div class="grid"><div class="card" id="pgConc"></div><div class="card" id="pgInfo"></div></div>
+<div class="verdict"><b>Read</b>
+3,611 ranking pages. About 4 pages (0.1%) carry 51.9% of traffic, the homepage and a handful of core pages. About 40 pages (1.1%) sit in the 1K-10K band and carry 15.7%. About 2,700 pages (75.2%) earn under 1K and carry 32.4%. About 850 pages (23.6%) earn nothing.
+<br><br><b>Diagnosis</b>
+The middle tier is the problem: we have almost no pages between 1K and 10K visits. That is where a topic-cluster and template strategy pays. Acko has 1,823 ranking pages and 17.7% at zero, so it is leaner. Part of our informational traffic also overlaps with vehicle and ID utility queries (parivahan.gov.in at 28M+ and uidai.gov.in appear in our competitor set), which brings volume but weak buying intent.
+<br><br><b>Plays</b>
+Cluster the 2,700 sub-1K pages around 10-12 pillars and move winners into the 1K-10K band with internal links and better intent match. Consolidate cannibalizing articles and redirect or noindex the zero-traffic tail after checking GSC impressions. Add an RTO and vehicle-registration cluster with clear paths into car and bike quotes.</div>
+</section>
+
+<section id="auth">
+<h2>4. Authority and backlinks</h2>
+<div class="grid"><div class="card" id="authBars"></div><div class="card" id="authInfo"></div></div>
+<div class="verdict"><b>Read</b>
+DR is 72 for both. We have more referring domains (5.8K vs 4.1K) and a higher followed share (76.4% vs 69.9%), but lost 252 domains in a month (−4%) and our homepage UR is 17 vs Acko's 37. Acko's 2.5M backlinks are mostly sitewide or low-value (99.8% from pages under UR 10); do not read that as a lead.
+<br><br><b>Diagnosis</b>
+DR 72 with homepage UR 17 means equity is not consolidating where we need it. A −252 drop in one month usually comes from lost or expired editorial placements, partner or affiliate pages, or old pages now redirecting or blocked. Neither site has meaningful links from UR 40+ pages, so a few real editorial links would be a differentiator.
+<br><br><b>Plays</b>
+Export lost links, reclaim the ones tied to our own redirects or 4XX responses, and ask for relinking where we earned them. Run data-led PR (claim trends, city premium indices, EV insurance) targeting DR 60+ finance and news domains. Point new links at hub pages and keep them one or two clicks from the homepage so UR flows to money pages.</div>
+</section>
+
+<section id="paid">
+<h2>5. Paid search overlap</h2>
+<div class="grid"><div class="card" id="paidBars"></div><div class="card" id="paidInfo"></div></div>
+<div class="verdict"><b>Read</b>
+Estimated paid traffic is 251K (+170K) and cost $201K (+$142K), against Acko's 189K and $111K. That is 81% more cost for 33% more visits (about $0.80 vs $0.59 per visit). We have 49 paid keywords already ranking top 10 organically (Acko 132), 14.4% of them (about 7) at position 1.
+<br><br><b>Diagnosis</b>
+Digit's all-channel visits rose +98.2K in the same month paid rose +170K and organic fell. Treat that as paid-led growth, not SEO growth. Organic value is $80.3K vs Acko's $248K per month, so Acko gets 3x more value from non-paid traffic.
+<br><br><b>Plays</b>
+Run a paid and organic overlap test on the roughly 7 position-1 terms (not branded defense): pause for 2 weeks and watch total clicks in GSC and Ads. Move the budget to non-brand terms where organic is weak. Share the keyword gap list with the paid team monthly.</div>
+</section>
+
+<section id="eng">
+<h2>6. Traffic and engagement (all channels, 30 days)</h2>
+<div class="grid"><div class="card" id="engBars"></div><div class="card" id="engInfo"></div></div>
+<div class="verdict"><b>Read</b>
+Visits 305K (+98.2K) vs Acko 703K. Pages per visit 2.57 vs 4.46; bounce 40.7% vs 35.0%; duration 6m13s vs 5m44s. Sources: 19 vs 47.
+<br><br><b>Diagnosis</b>
+Longer sessions with fewer pages means readers consume one article and leave; the path to quote is weak. One caution: modeled organic (476K) plus paid (251K) is more than the 305K all-channel visits, so Ahrefs' two models disagree for us. Use them for direction and take absolute numbers from GA4.
+<br><br><b>Plays</b>
+Add contextual quote modules and related-product blocks inside articles, run internal-link tests from top articles to product pages, and fix mobile CWV on the top 50 landing pages. Target pages per visit 3.5 and bounce under 35% on organic landings.</div>
+</section>
+
+<section id="tech">
+<h2>7. Technical flag: Ahrefs crawl is blocked</h2>
+<div class="card"><b>All 14,390 crawled URLs returned 4XX (403), and the overview shows a 403 badge.</b>
+<p class="note" style="margin:6px 0 0">Most likely a WAF or bot-management rule on Ahrefs' user agent, not a user-facing outage. Acko's crawl is readable (40.9% 200, 36.6% redirects, 3.6% 404, 18.8% other 4XX). Whitelist AhrefsSiteAudit, then confirm real indexing and crawl stats in Search Console, and verify AI crawlers are not caught by the same rule.</p></div>
+</section>
+
+<section id="plan">
+<h2>8. Roadmap, owners and KPIs</h2>
+<div class="card scroll"><table>
+<tr><th>When</th><th>Action</th><th>Evidence</th><th>KPI</th></tr>
+<tr><td><span class="pri p1">Sprint 1</span></td><td>WAF allow-list for Ahrefs and AI bots; log-file check</td><td>14,390 URLs at 403; AI Mode −869</td><td>Clean audit; bot 200 rate</td></tr>
+<tr><td><span class="pri p1">Sprint 1</span></td><td>Recover the 402 lost top-3 keywords; refresh decayed URLs</td><td>Top 3 −402; organic −31.6K</td><td>+30K organic visits</td></tr>
+<tr><td><span class="pri p1">Sprint 1</span></td><td>Split branded drop by query in GSC; overlap test on position-1 paid terms</td><td>Branded −38K; paid cost +$142K</td><td>Paid cost −10-15%</td></tr>
+<tr><td><span class="pri p2">30-60 days</span></td><td>Answer-first blocks, tables, schema on top-cited pages; prompt tracker</td><td>2.2x AI lead; AI Mode loss</td><td>AI prompts 34.6K to 45K</td></tr>
+<tr><td><span class="pri p2">30-60 days</span></td><td>Head-term hubs and scalable templates; consolidate the sub-1K tail</td><td>Non-brand 6.4 vs 14.5 visits per keyword</td><td>Non-brand 120K to 180K</td></tr>
+<tr><td><span class="pri p2">30-60 days</span></td><td>Lift pos 4-10 quote and renew pages</td><td>Transactional 264K vs 489K</td><td>+40K transactional</td></tr>
+<tr><td><span class="pri p3">60-90 days</span></td><td>RTO and vehicle-info cluster tied to quotes</td><td>Gov competitors at 28M+ visits</td><td>+50K visits</td></tr>
+<tr><td><span class="pri p3">60-90 days</span></td><td>Link reclamation and data-led PR to hubs</td><td>−252 domains; homepage UR 17 vs 37</td><td>UR 30+; net ref. domains positive</td></tr>
+<tr><td><span class="pri p3">60-90 days</span></td><td>In-article quote CTAs; mobile CWV fixes</td><td>2.57 vs 4.46 pages per visit</td><td>3.5 pages per visit</td></tr>
+</table></div>
+</section>
+
+<footer>Method notes: Ahrefs traffic and value are modeled estimates. Digit is filtered to India; Acko is all locations (99.3% India), so the difference is small. Derived metrics (visits per keyword, branded share, cost per visit, page counts by traffic band) are my calculations from the export. Items labelled Diagnosis are hypotheses to validate in GSC, GA4, server logs and Ads, not confirmed causes.</footer>
+</main>
+<script>
+var D='var(--dg)',A='var(--ac)';
+function fmt(n){return n>=1e6?(n/1e6).toFixed(1)+'M':n>=1000?(n/1000).toFixed(n>=1e5?0:1).replace('.0','')+'K':''+n}
+function bars(title,sub,rows){
+  var h='<h3>'+title+'</h3>'+(sub?'<div class="note">'+sub+'</div>':'');
+  rows.forEach(function(r){
+    var m=Math.max(r[1],r[2]);
+    h+='<div class="row"><div class="lbl"><span>'+r[0]+'</span><span class="note">'+(r[3]||'')+'</span></div>'+
+    '<div class="bar" title="Digit"><i style="width:'+(r[1]/m*100)+'%;background:'+D+'"></i></div>'+
+    '<div class="bar" title="Acko"><i style="width:'+(r[2]/m*100)+'%;background:'+A+'"></i></div>'+
+    '<div class="note"><i class="dot dg"></i>'+(r[4]||fmt(r[1]))+' &nbsp; <i class="dot ac"></i>'+(r[5]||fmt(r[2]))+'</div></div>';
+  });
+  return h;
+}
+function $(id){return document.getElementById(id)}
+var hero=[['AI prompts','34.6K','15.6K','win'],['Organic traffic','476K','658K','lose'],['Top-3 keywords','15.2K','6.3K','win'],['Referring domains','5.8K','4.1K','win'],['All-channel visits','305K','703K','lose'],['Est. paid cost','$201K','$111K','lose']];
+$('hero').innerHTML=hero.map(function(h){return '<div class="card"><div class="note">'+h[0]+'</div><div class="big" style="color:'+D+'">'+h[1]+'</div><div class="note"><i class="dot ac"></i>Acko '+h[2]+' · <span class="'+h[3]+'">'+(h[3]=='win'?'Digit ahead':'Digit behind')+'</span></div></div>'}).join('');
+$('aiTotal').innerHTML=bars('All platforms','Prompts citing the site',[['All AI platforms',34600,15600,'+2.4K vs −726'],['AI Overviews',19500,7300,'+1.6K vs −8']]);
+$('aiPlat').innerHTML=bars('By platform','Prompts',[['Perplexity',5900,2300,'+589 vs −520'],['AI Mode',4000,2100,'−869 vs −744'],['ChatGPT',2000,1500,'+770 vs +474'],['Gemini',1700,1200,'+292 vs +80'],['Copilot (paused)',1500,1100,'−9 vs −8']]);
+$('orgBars').innerHTML=bars('Keywords and traffic','Estimated, monthly',[['Organic keywords',30000,24100,'+161 vs −1.4K'],['Top-3 keywords',15200,6300,'−402 vs −548'],['Organic traffic',476000,658000,'−31.6K vs −143K'],['Non-branded traffic',119900,215500,'+6.4K vs −57.1K'],['Branded traffic',356500,442400,'−38K vs −85.9K']]);
+$('intent').innerHTML=bars('Traffic by search intent','Estimated visits',[['Informational',455700,643000],['Transactional',264400,489000],['Commercial',271500,371100],['Navigational',221000,366100],['Local',51400,36900]]);
+$('pgConc').innerHTML=bars('Share of ranking pages','Percent of pages vs traffic share by traffic band',[['Pages with zero traffic',23.6,17.7,'',  '23.6%','17.7%'],['Pages with 1-1,000 visits',75.2,79.8,'','75.2%','79.8%'],['Pages with 10,001+ visits',0.1,0.5,'','0.1%','0.5%']]);
+$('pgInfo').innerHTML='<h3>Traffic share of the top band</h3><div class="note">Share of organic traffic from pages with 10,001+ visits</div><div class="big" style="color:'+D+'">51.9%</div><div class="note"><i class="dot ac"></i>Acko 67.7%. Both depend on a few pages. Digit has 3,611 ranking pages in total and Acko 1,823, so Digit has more breadth to build on.</div><div class="row"><div class="note">Digit page types: Article (largest), Listing, Landing. Site pages hold about 51% of traffic (the homepage and core pages).</div></div>';
+$('authBars').innerHTML=bars('Authority','',[['Domain Rating',72,72,'+1 vs −1'],['URL Rating',17,37],['Referring domains',5800,4100,'−252 vs −124'],['Followed ref. domains %',76.4,69.9,'','76.4%','69.9%']]);
+$('authInfo').innerHTML=bars('Backlink volume','Raw counts',[['Total backlinks',371000,2500000,'−522 vs +47.3K']])+'<div class="note">Acko\'s 2.5M backlinks: 99.8% have UR below 10, so volume is high but quality is low. Digit: 100% of 371K links also sit below UR 10, with only 85 above it. Neither site has links from UR 40+ pages.</div>';
+$('paidBars').innerHTML=bars('Paid search','Estimated, monthly',[['Paid traffic',251000,189000,'+170K vs +92.3K'],['Est. paid cost ($)',201000,111000,'+142K vs +53.9K','$201K','$111K'],['Paid keywords',292,304,'+109 vs +3'],['Ads',484,522,'+211 vs +31']]);
+$('paidInfo').innerHTML='<h3>Paid vs organic</h3><div class="note">Cost per paid visit</div><div class="big" style="color:'+D+'">$0.80</div><div class="note"><i class="dot ac"></i>Acko $0.59. Organic value: Digit $80.3K vs Acko $248K per month, so Acko earns about 3x more value from free traffic.</div>';
+$('engBars').innerHTML=bars('Engagement','Last 30 days',[['Visits',305000,703000,'+98.2K vs +51.7K'],['Unique visitors',287000,670000],['Page views',783000,3100000],['Pages per visit',2.57,4.46,'','2.57','4.46'],['Bounce rate %',40.7,35,'lower is better','40.7%','35.0%']]);
+$('engInfo').innerHTML='<h3>What this means</h3><div class="note">Visit duration</div><div class="big" style="color:'+D+'">6m 13s</div><div class="note"><i class="dot ac"></i>Acko 5m 44s. Traffic sources: Digit 19, Acko 47. Acko draws from more channels, so Digit has room to add referral, social and email traffic.</div>';
+</script>
+</body>
+</html>

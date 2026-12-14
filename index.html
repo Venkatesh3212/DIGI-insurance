@@ -2,181 +2,204 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Digit report compared to Acko</title>
-<meta name="claude:search" content="A comparison dashboard of Digit Insurance (godigit.com) against Acko (acko.com) built from Ahrefs Site Explorer data dated 11 Dec 2026. Covers AI and LLM visibility, organic traffic, search intent, backlinks, paid search, engagement and a prioritised action plan. Looks like an SEO audit or competitor benchmark report.">
+<title>Digit analysis: SEO benchmark vs Acko, HDFC ERGO, ICICI Lombard, Star Health</title>
+<meta name="claude:search" content="Competitive SEO benchmark dashboard for Digit Insurance (godigit.com) against Acko, HDFC ERGO, ICICI Lombard and Star Health, built from Ahrefs exports (Dec 2026) and a Screaming Frog technical crawl. Covers AI and LLM citations, organic traffic, brand dependence, search intent, authority, paid search, engagement, technical issues and a prioritised roadmap.">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>📊</text></svg>">
 <style>
-:root{--bg:#f6f5f1;--card:#fff;--ink:#1c1b19;--mute:#6b675f;--line:#e4e1d8;--dg:#d98a00;--ac:#5b3fd0;--good:#1b7f4b;--bad:#b3341f;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15140f;--card:#201f19;--ink:#f1efe8;--mute:#a09b8f;--line:#35332a;--dg:#f2b233;--ac:#9a85f5;--good:#5fd08e;--bad:#ff8a73;color-scheme:dark}}
-:root[data-theme="dark"]{--bg:#15140f;--card:#201f19;--ink:#f1efe8;--mute:#a09b8f;--line:#35332a;--dg:#f2b233;--ac:#9a85f5;--good:#5fd08e;--bad:#ff8a73;color-scheme:dark}
+:root{--bg:#f6f5f1;--card:#fff;--ink:#1c1b19;--mute:#6b675f;--line:#e4e1d8;--dg:#d98a00;--oth:#8a93a6;--good:#1b7f4b;--bad:#b3341f;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15140f;--card:#201f19;--ink:#f1efe8;--mute:#a09b8f;--line:#35332a;--dg:#f2b233;--oth:#6f7a90;--good:#5fd08e;--bad:#ff8a73;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#15140f;--card:#201f19;--ink:#f1efe8;--mute:#a09b8f;--line:#35332a;--dg:#f2b233;--oth:#6f7a90;--good:#5fd08e;--bad:#ff8a73;color-scheme:dark}
 html{scroll-padding-top:env(safe-area-inset-top,0px)}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Segoe UI",system-ui,-apple-system,sans-serif}
-main{max-width:1040px;margin:0 auto;padding:20px 16px 64px}
-h1{font-family:Georgia,"Times New Roman",serif;font-size:clamp(28px,5vw,44px);line-height:1.1;margin:8px 0 10px;max-width:22ch}
-h2{font-family:Georgia,serif;font-size:26px;margin:0 0 4px}
-.sub{color:var(--mute);max-width:70ch;margin:0 0 14px}
-section{margin-top:44px}
-.key{display:flex;gap:16px;align-items:center;font-size:14px;margin:6px 0 14px}
-.dot{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:6px;vertical-align:-1px}
-.dg{background:var(--dg)}.ac{background:var(--ac)}
-.grid{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+main{max-width:1080px;margin:0 auto;padding:20px 16px 64px}
+h1{font-family:Georgia,"Times New Roman",serif;font-size:clamp(28px,5vw,42px);line-height:1.1;margin:8px 0 10px}
+h2{font-family:Georgia,serif;font-size:25px;margin:0 0 4px}
+h3{margin:0 0 6px;font-size:15px}
+.sub{color:var(--mute);max-width:75ch;margin:0 0 12px}
+section{margin-top:42px}
+.grid{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
 .card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px}
-.card h3{margin:0 0 2px;font-size:15px}
-.big{font-size:30px;font-weight:700;line-height:1.1}
 .note{font-size:13px;color:var(--mute)}
-.row{margin:11px 0}
-.row .lbl{display:flex;justify-content:space-between;font-size:13.5px;margin-bottom:3px}
-.bar{height:9px;border-radius:5px;background:var(--line);overflow:hidden;margin-bottom:3px}
-.bar i{display:block;height:100%}
-.verdict{border-left:4px solid var(--dg);background:var(--card);padding:12px 16px;border-radius:0 10px 10px 0;margin-top:14px}
-.verdict b{display:block;margin-bottom:2px}
-.win{color:var(--good);font-weight:600}.lose{color:var(--bad);font-weight:600}
-.scroll{overflow-x:auto}
-table{border-collapse:collapse;width:100%;min-width:560px;font-size:14.5px}
-th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
-th{font-weight:600;color:var(--mute);font-size:13px}
-td.n{text-align:right;font-variant-numeric:tabular-nums}
-.pri{display:inline-block;padding:1px 8px;border-radius:9px;font-size:12px;font-weight:600;color:#fff}
-.p1{background:var(--bad)}.p2{background:#b87400}.p3{background:var(--good)}
-.hero{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));margin-top:18px}
-.hero .card .big{font-size:26px}
-footer{margin-top:50px;font-size:13px;color:var(--mute);border-top:1px solid var(--line);padding-top:14px}
 .tag{font-size:12.5px;color:var(--mute)}
+.r{display:grid;grid-template-columns:92px 1fr 64px;gap:8px;align-items:center;margin:5px 0;font-size:13.5px}
+.r .b{height:10px;border-radius:5px;background:var(--line);overflow:hidden}
+.r .b i{display:block;height:100%;background:var(--oth)}
+.r.d{font-weight:700}.r.d .b i{background:var(--dg)}
+.r span:last-child{text-align:right;font-variant-numeric:tabular-nums}
+.rk{float:right;font-size:12px;font-weight:700;padding:1px 8px;border-radius:9px;color:#fff}
+.g{background:var(--good)}.m{background:#b87400}.x{background:var(--bad)}
+.verdict{border-left:4px solid var(--dg);background:var(--card);padding:12px 16px;border-radius:0 10px 10px 0;margin-top:14px}
+.verdict b{display:block;margin:8px 0 2px}.verdict b:first-child{margin-top:0}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;min-width:620px;font-size:14px}
+th,td{text-align:left;padding:7px 9px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:600;color:var(--mute);font-size:12.5px}
+td.n{text-align:right;font-variant-numeric:tabular-nums}
+.pri{display:inline-block;padding:1px 8px;border-radius:9px;font-size:12px;font-weight:600;color:#fff;white-space:nowrap}
+.p1{background:var(--bad)}.p2{background:#b87400}.p3{background:var(--good)}
+.hl{background:rgba(217,138,0,.12)}
+footer{margin-top:46px;font-size:13px;color:var(--mute);border-top:1px solid var(--line);padding-top:14px}
 </style>
 </head>
 <body>
 <main>
-<p class="tag">Digit SEO team · Internal competitive read vs Acko · Ahrefs Site Explorer, 11 Dec 2026 (change = last month). Directional, validate against GSC and GA4 before budget decisions.</p>
-<h1>Digit report compared to Acko</h1>
-<p class="sub">Short read: we win on AI citations, ranking breadth and link-domain quality, and we are losing less than Acko is. We are still a brand-led site (about 75% of organic traffic is branded vs 67% for Acko), our non-brand yield per keyword is half of Acko's, and the last month's visit growth looks paid-led. Below is the diagnosis per area and what I would run.</p>
-<div class="key"><span><i class="dot dg"></i>Digit (godigit.com)</span><span><i class="dot ac"></i>Acko (acko.com)</span></div>
+<p class="tag">Digit SEO team · Competitive benchmark · Ahrefs Site Explorer (11-14 Dec 2026, changes = last month) + Screaming Frog crawl of godigit.com</p>
+<h1>Digit analysis: SEO benchmark vs Acko, HDFC ERGO, ICICI Lombard and Star Health</h1>
+<p class="sub">Five-way comparison, section by section: where Digit ranks, why, and what we run next. Amber bars are Digit. "Rank" is Digit's position out of 5 on that metric (green = top 2, red = bottom 2).</p>
 
-<div class="hero" id="hero"></div>
+<section id="exec">
+<h2>Executive summary</h2>
+<div class="card scroll"><table id="score"></table></div>
+<div class="verdict"><b>The one-paragraph read</b>
+Digit is a top-3 player on AI citations and the clear #1 on the LLM-native platforms (ChatGPT, Gemini, Perplexity). It is last or near last on the things that make money: organic traffic value per visit ($0.17 vs $0.38-0.93), commercial and transactional traffic, homepage URL Rating, pages per visit and traffic per ranking page. Digit is also the most brand-dependent site in the set (75% of organic traffic is branded). HDFC ERGO is the model to copy: it grew organic traffic +8% on non-branded, commercial and transactional gains while Digit, Acko, ICICI and Star all fell.
+<b>What changed from my earlier Acko-only read</b>
+Digit's "AI lead" holds against Acko and HDFC only; ICICI Lombard and Star Health are level with us. The paid-spend jump is market-wide (every site added +78K to +170K paid visits this month), so it looks seasonal or an Ahrefs data refresh and is not a Digit-specific problem. AI Mode losses are also market-wide.</div>
+</section>
 
 <section id="ai">
 <h2>1. AI and LLM visibility</h2>
-<p class="sub">Prompts where the domain is cited, monthly volume. Digit cites across 4.2K pages, Acko 1.7K.</p>
-<div class="grid"><div class="card" id="aiTotal"></div><div class="card" id="aiPlat"></div></div>
+<p class="sub">Prompts citing each domain, monthly volume. Ahrefs AI prompt data.</p>
+<div class="grid" id="g_ai"></div>
 <div class="verdict"><b>Read</b>
-We are cited roughly 2.2x more than Acko (34.6K vs 15.6K) and net positive (+2.4K vs −726). Gains came from ChatGPT (+770), Perplexity (+589) and Gemini (+292). The leak is Google AI Mode: −869 prompts and −409 pages, our single biggest negative. Acko lost 744 there too, so this looks like an AI Mode volatility event and not only our problem.
-<br><br><b>Diagnosis</b>
-AI Mode losses on a page-level drop (−409) usually mean lost passage eligibility, not lost rankings. Two things to check: (1) our WAF is returning 403 to Ahrefs, so confirm in server logs that Googlebot, Google-Extended, OAI-SearchBot, PerplexityBot and ClaudeBot get 200s; (2) whether the lost pages are ones whose answer sits below long intros or inside tabs and accordions.
-<br><br><b>Plays</b>
-Put a 40-60 word direct answer under each H1/H2 on top-cited pages, add comparison tables (third party vs comprehensive, zero dep vs standard, IDV factors) and keep FAQ and Article schema valid. Publish dated, sourced facts (CSR, garage counts, TAT) that models can quote. Build a fixed prompt set of 200 queries across car, bike, health, term and track citation share weekly against Acko.</div>
+Total: Star 36.6K, ICICI 35.1K, Digit 34.6K (+2.4K, the only one of the three still growing, with ICICI +706). Digit is #1 on Perplexity (5.9K), ChatGPT (2K) and Gemini (1.7K) but #3 in Google AI Overviews (19.5K vs 25.2K ICICI, 25.1K Star) and #3 in AI Mode (4K vs 6K Star). Every site lost AI Mode prompts (Digit −869, Star −1.4K, ICICI −620, Acko −744, HDFC −484), so treat it as a Google change.
+<b>Diagnosis</b>
+We win where models cite quotable, structured pages and lose where Google ranks by classic relevance plus authority. The AIO gap of about 5.6K prompts is the same shape as our non-brand and top-of-page gaps in section 3.
+<b>Plays</b>
+Answer-first blocks and comparison tables on our best pages for AIO intents (health, car, bike, term), keep FAQ and Article schema valid, publish dated facts (CSR, garage counts, claim TAT). Track a fixed 200-prompt set weekly by platform. Keep GPTBot, PerplexityBot and Google-Extended allowed in robots and the WAF.</div>
 </section>
 
 <section id="org">
-<h2>2. Organic search and rankings</h2>
-<p class="sub">Ahrefs intent labels overlap (a keyword can be informational and commercial), so do not sum the intent rows.</p>
-<div class="grid"><div class="card" id="orgBars"></div><div class="card" id="intent"></div></div>
+<h2>2. Organic traffic, value and brand dependence</h2>
+<div class="grid" id="g_org"></div>
 <div class="verdict"><b>Read</b>
-Digit has 30K keywords with 15.2K in the top 3, yet 476K traffic against Acko's 658K. Brand is the explanation: branded traffic is 356.5K of 476.4K (75%), non-branded only 119.9K from 18.7K keywords, about 6.4 visits per keyword vs Acko's 14.5 (215.5K from 14.9K). Our non-brand keywords are numerous but low-volume or low-CTR.
-<br>Momentum favors us: organic −31.6K (−6%) vs Acko −143K (−18%). Acko's transactional traffic fell 138.9K while commercial grew +48.4K; ours fell −38.1K transactional and −7.3K commercial. Acko is moving mix toward commercial, we are flat.
-<br><br><b>Diagnosis</b>
-A top-3 count this high with this traffic suggests many top-3 positions are brand variants (customer care, claim, renewal, login) and long-tail queries. Branded traffic −38K can be brand demand, seasonality or AI Overviews absorbing brand clicks; split it in GSC by query before calling it a loss. Navigational traffic at 221K vs 366K also says Acko simply has more brand demand, which SEO cannot close alone.
-<br><br><b>Plays</b>
-Non-brand: build head-term hubs (car insurance, bike insurance, health insurance, term insurance) with scalable child templates: car model, city, RTO code, insurer-plan pages. Commercial: add comparison and "best plan" pages with fresh premium data. Transactional: pull position 4-10 quote and renew pages and fix title, snippet and internal link equity first, as that is the cheapest traffic. Find the 402 lost top-3 keywords (Ahrefs position history) and refresh decayed URLs this sprint.</div>
+Organic traffic: Star 1M, Acko 658K, ICICI 567K, Digit 476K, HDFC 457K. Value is a different ranking: HDFC $424K, Star $375K, ICICI $284K, Acko $248K, Digit $80.3K. Per visit Digit earns $0.17 against HDFC $0.93. Brand share of organic traffic: Digit 75%, Acko 67%, Star 67%, HDFC 47%, ICICI 39%. Non-branded traffic: ICICI and Star about 347K, HDFC 242K, Acko 216K, Digit 120K.
+<b>Diagnosis</b>
+Ahrefs value is priced at CPC, so a low value per visit means our traffic is mostly branded and informational, which carries low CPCs. Digit has 15.2K top-3 keywords (#3 of 5) yet earns only about 31 visits per top-3 keyword (Acko 104, HDFC 69, Star 47). Our top-3 positions are probably brand variants and long tail. This is a hypothesis to validate by splitting GSC by query class. Digit is shrinking the least of the decliners (−6% vs Acko −18%, ICICI −9%, Star −9%), and only HDFC grew (+8%).
+<b>Plays</b>
+Build non-brand hubs for the four product heads, plus templates (model, city, RTO) with comparison and premium data. Target keywords with commercial CPC (renewal, comparison, "best plan", add-ons) instead of more informational volume. Set a KPI on non-brand value per visit, not only sessions.</div>
 </section>
 
-<section id="pages">
-<h2>3. Page and content health</h2>
-<div class="grid"><div class="card" id="pgConc"></div><div class="card" id="pgInfo"></div></div>
+<section id="intent">
+<h2>3. Search intent: where the revenue queries sit</h2>
+<div class="grid" id="g_int"></div>
 <div class="verdict"><b>Read</b>
-3,611 ranking pages. About 4 pages (0.1%) carry 51.9% of traffic, the homepage and a handful of core pages. About 40 pages (1.1%) sit in the 1K-10K band and carry 15.7%. About 2,700 pages (75.2%) earn under 1K and carry 32.4%. About 850 pages (23.6%) earn nothing.
-<br><br><b>Diagnosis</b>
-The middle tier is the problem: we have almost no pages between 1K and 10K visits. That is where a topic-cluster and template strategy pays. Acko has 1,823 ranking pages and 17.7% at zero, so it is leaner. Part of our informational traffic also overlaps with vehicle and ID utility queries (parivahan.gov.in at 28M+ and uidai.gov.in appear in our competitor set), which brings volume but weak buying intent.
-<br><br><b>Plays</b>
-Cluster the 2,700 sub-1K pages around 10-12 pillars and move winners into the 1K-10K band with internal links and better intent match. Consolidate cannibalizing articles and redirect or noindex the zero-traffic tail after checking GSC impressions. Add an RTO and vehicle-registration cluster with clear paths into car and bike quotes.</div>
+Digit is last in commercial (271.5K) and transactional (264.4K) organic traffic. HDFC is the only site growing both (commercial +39.5K, transactional +69.8K, non-branded +26.3K). Acko is gaining commercial (+48.4K) but lost 139K transactional; ICICI and Star lost 70-123K on both.
+<b>Diagnosis</b>
+The market lost buy-intent clicks this month (AI Overviews and paid ads taking the top of the SERP). HDFC held share with heavy paid support (see section 5), so part of its gain is substitution of organic for paid presence on the same keywords. That is something to verify.
+<b>Plays</b>
+Move position 4-10 quote, renewal and comparison pages into the top 3 through title and snippet testing, internal links from top articles and refreshed premium tables. Pick 25 transactional keywords where HDFC gained and audit its landing pages.</div>
 </section>
 
 <section id="auth">
-<h2>4. Authority and backlinks</h2>
-<div class="grid"><div class="card" id="authBars"></div><div class="card" id="authInfo"></div></div>
+<h2>4. Authority and links</h2>
+<div class="grid" id="g_auth"></div>
 <div class="verdict"><b>Read</b>
-DR is 72 for both. We have more referring domains (5.8K vs 4.1K) and a higher followed share (76.4% vs 69.9%), but lost 252 domains in a month (−4%) and our homepage UR is 17 vs Acko's 37. Acko's 2.5M backlinks are mostly sitewide or low-value (99.8% from pages under UR 10); do not read that as a lead.
-<br><br><b>Diagnosis</b>
-DR 72 with homepage UR 17 means equity is not consolidating where we need it. A −252 drop in one month usually comes from lost or expired editorial placements, partner or affiliate pages, or old pages now redirecting or blocked. Neither site has meaningful links from UR 40+ pages, so a few real editorial links would be a differentiator.
-<br><br><b>Plays</b>
-Export lost links, reclaim the ones tied to our own redirects or 4XX responses, and ask for relinking where we earned them. Run data-led PR (claim trends, city premium indices, EV insurance) targeting DR 60+ finance and news domains. Point new links at hub pages and keep them one or two clicks from the homepage so UR flows to money pages.</div>
+DR is within 3 points across the set (72-75), so authority is not the gap. Our homepage UR is 17, the lowest (Acko 37, ICICI and Star 35, HDFC 26). We lost 252 referring domains (−4.2%), the worst in the set, and our 371K backlinks are static. All five sites have almost no links from pages at UR 40+, so differences here are about how link equity is routed.
+<b>Diagnosis</b>
+DR 72 with homepage UR 17 means our links land on deep pages and are not consolidating on hubs. The −252 net loss needs a lost-links export to decide if it is expired placements, redirects or partner pages.
+<b>Plays</b>
+Reclaim lost links, run data-led PR (claim data, city premium indices) to DR 60+ publishers, and point new links and internal links at the product hubs. HDFC added 231K backlinks this month and is worth a competitor link audit.</div>
 </section>
 
 <section id="paid">
-<h2>5. Paid search overlap</h2>
-<div class="grid"><div class="card" id="paidBars"></div><div class="card" id="paidInfo"></div></div>
+<h2>5. Paid search and cannibalisation</h2>
+<div class="grid" id="g_paid"></div>
 <div class="verdict"><b>Read</b>
-Estimated paid traffic is 251K (+170K) and cost $201K (+$142K), against Acko's 189K and $111K. That is 81% more cost for 33% more visits (about $0.80 vs $0.59 per visit). We have 49 paid keywords already ranking top 10 organically (Acko 132), 14.4% of them (about 7) at position 1.
-<br><br><b>Diagnosis</b>
-Digit's all-channel visits rose +98.2K in the same month paid rose +170K and organic fell. Treat that as paid-led growth, not SEO growth. Organic value is $80.3K vs Acko's $248K per month, so Acko gets 3x more value from non-paid traffic.
-<br><br><b>Plays</b>
-Run a paid and organic overlap test on the roughly 7 position-1 terms (not branded defense): pause for 2 weeks and watch total clicks in GSC and Ads. Move the budget to non-brand terms where organic is weak. Share the keyword gap list with the paid team monthly.</div>
+Estimated paid cost: HDFC $399K, Digit $201K, ICICI $194K, Acko $111K, Star $70K (falling). Paid traffic rose +78K to +170K at every site, so the move is market-wide. Digit's $0.80 per paid visit is above ICICI ($0.70), Acko ($0.59) and Star ($0.50). Organic top-10 keywords that are also bought: Digit 49, Acko 132, Star 256, HDFC 368, ICICI 445. 14% of Digit's overlap sits at position 1 (HDFC 48%, Star 66%).
+<b>Diagnosis</b>
+We have the least overlap, which is efficient. Our risk is higher cost per visit, not duplication.
+<b>Plays</b>
+Pause-test the roughly 7 position-1 overlaps, review match types on the 292 paid keywords, and ask the paid team to explain the cost-per-visit gap against ICICI and Acko.</div>
 </section>
 
 <section id="eng">
-<h2>6. Traffic and engagement (all channels, 30 days)</h2>
-<div class="grid"><div class="card" id="engBars"></div><div class="card" id="engInfo"></div></div>
+<h2>6. Engagement and page efficiency</h2>
+<div class="grid" id="g_eng"></div>
 <div class="verdict"><b>Read</b>
-Visits 305K (+98.2K) vs Acko 703K. Pages per visit 2.57 vs 4.46; bounce 40.7% vs 35.0%; duration 6m13s vs 5m44s. Sources: 19 vs 47.
-<br><br><b>Diagnosis</b>
-Longer sessions with fewer pages means readers consume one article and leave; the path to quote is weak. One caution: modeled organic (476K) plus paid (251K) is more than the 305K all-channel visits, so Ahrefs' two models disagree for us. Use them for direction and take absolute numbers from GA4.
-<br><br><b>Plays</b>
-Add contextual quote modules and related-product blocks inside articles, run internal-link tests from top articles to product pages, and fix mobile CWV on the top 50 landing pages. Target pages per visit 3.5 and bounce under 35% on organic landings.</div>
+Visits grew fastest at Digit (+98K, about +48%) to 305K, behind Acko (703K), HDFC (425K) and ICICI (400K). We have the lowest pages per visit (2.57), the second-worst bounce (40.7%) and the lowest traffic per ranking page (132). 23.6% of our 3,611 ranking pages get zero traffic; 52% of traffic comes from the top 0.1% of pages.
+<b>Diagnosis</b>
+We have as many ranking pages as ICICI (3,650) and Star (3,892) but get roughly half to a third of the traffic per page. That is a content quality and intent-match problem, not a coverage problem. Caution: Ahrefs organic (476K) is above all-channel visits (305K) for us, so use these tools for direction and calibrate with GA4.
+<b>Plays</b>
+Consolidate and prune sub-1K pages into 10-12 topic clusters, add quote and related-product modules to articles, and fix mobile CWV on the top 50 landing pages. Target 3.5 pages per visit.</div>
 </section>
 
 <section id="tech">
-<h2>7. Technical flag: Ahrefs crawl is blocked</h2>
-<div class="card"><b>All 14,390 crawled URLs returned 4XX (403), and the overview shows a 403 badge.</b>
-<p class="note" style="margin:6px 0 0">Most likely a WAF or bot-management rule on Ahrefs' user agent, not a user-facing outage. Acko's crawl is readable (40.9% 200, 36.6% redirects, 3.6% 404, 18.8% other 4XX). Whitelist AhrefsSiteAudit, then confirm real indexing and crawl stats in Search Console, and verify AI crawlers are not caught by the same rule.</p></div>
+<h2>7. Technical SEO: Screaming Frog crawl of godigit.com</h2>
+<p class="sub">Screaming Frog crawled the site normally, so it is not broken for users. The 403 in Ahrefs (14,390 URLs) and HDFC's 406 (7,443) are bot-management rules. ICICI (38% 200, 55% redirects) and Star (67% 200) crawl fine.</p>
+<div class="card scroll"><table>
+<tr><th>Priority</th><th>Issue (Screaming Frog)</th><th>URLs</th><th>Why it matters and fix</th></tr>
+<tr class="hl"><td><span class="pri p1">High</span></td><td>Internal 4xx</td><td class="n">141</td><td>Broken internal links waste crawl budget and equity. Fix links or redirect the targets.</td></tr>
+<tr class="hl"><td><span class="pri p1">High</span></td><td>Canonicals missing</td><td class="n">1,781 (59%)</td><td>Most pages have no self-referencing canonical. Parameter and duplicate variants can split signals. Add canonicals in the template.</td></tr>
+<tr class="hl"><td><span class="pri p1">High</span></td><td>Noindex / nofollow / blocked by robots</td><td class="n">44 / 10 / 18</td><td>Confirm none are product or hub pages. Review in GSC coverage.</td></tr>
+<tr class="hl"><td><span class="pri p1">High</span></td><td>Canonicalised to another URL</td><td class="n">14</td><td>Check these point to the intended page.</td></tr>
+<tr class="hl"><td><span class="pri p1">High</span></td><td>Hreflang missing return links / multiple entries</td><td class="n">15 / 1</td><td>Invalid pairs are ignored by Google. Add reciprocal tags or remove.</td></tr>
+<tr class="hl"><td><span class="pri p1">High</span></td><td>Invalid or multiple &lt;head&gt;; head not first / missing</td><td class="n">26 / 26 / 1 / 1</td><td>Broken head markup can cause Google to drop title, canonical or meta tags. Fix the template (likely one component).</td></tr>
+<tr class="hl"><td><span class="pri p1">High</span></td><td>Pages without internal outlinks; soft 404; HTML over 2 MB; HTTP URLs; mixed content</td><td class="n">27 / 1 / 1 / 13 / 4</td><td>Dead-end pages, a soft 404 and insecure resources. Small counts, quick wins.</td></tr>
+<tr><td><span class="pri p2">Medium</span></td><td>Page titles over 60 chars / over 561px</td><td class="n">582 (47%) / 494 (40%)</td><td>Titles are being truncated in SERPs. Rewrite the top 100 by impressions first, put the keyword in the first 50 characters.</td></tr>
+<tr><td><span class="pri p2">Medium</span></td><td>H1 missing / multiple</td><td class="n">96 (7.8%) / 13</td><td>Missing H1 weakens topical signal on those pages.</td></tr>
+<tr><td><span class="pri p2">Medium</span></td><td>Titles below 30 chars / below 200px / duplicate / missing</td><td class="n">49 / 25 / 2 / 1</td><td>Wasted SERP space and duplicates.</td></tr>
+<tr><td><span class="pri p2">Medium</span></td><td>Images over 100 kB; low content pages</td><td class="n">248 / 3</td><td>Page-speed and LCP. Compress and serve WebP/AVIF.</td></tr>
+<tr><td><span class="pri p3">Low</span></td><td>Images missing size attributes</td><td class="n">2,306 (88%)</td><td>Layout shift (CLS). Add width and height in the template.</td></tr>
+<tr><td><span class="pri p3">Low</span></td><td>Meta descriptions over 155 chars / missing / duplicate</td><td class="n">795 (64%) / 20 / 2</td><td>Snippets cut off. Meta is not a ranking factor but affects CTR.</td></tr>
+<tr><td><span class="pri p3">Low</span></td><td>Images missing alt attribute / empty alt</td><td class="n">555 / 238</td><td>Accessibility and image search.</td></tr>
+<tr><td><span class="pri p3">Low</span></td><td>Pages with many followed external links</td><td class="n">1,094 (89%)</td><td>Likely site-wide footer or partner links. Review rel attributes on them.</td></tr>
+<tr><td><span class="pri p3">Low</span></td><td>Internal redirects (3xx) / internal nofollow links</td><td class="n">254 / 221</td><td>Link directly to final URLs. Check nofollow is intended on internal links.</td></tr>
+<tr><td><span class="pri p3">Low</span></td><td>URL hygiene: params, GA params, uppercase, underscores, spaces, over 115 chars</td><td class="n">33 / 33 / 17 / 32 / 7 / 52</td><td>Clean up and canonicalise.</td></tr>
+<tr><td><span class="pri p3">Low</span></td><td>Security headers: missing X-Frame-Options; unsafe cross-origin links</td><td class="n">5,274 (93%) / 1,209</td><td>Hardening only. Add the header and rel="noopener".</td></tr>
+</table></div>
+<div class="verdict"><b>Read</b>
+The technical base is healthy where it matters (few 5xx, very few titles missing, small redirect chains), unlike ICICI's 55% redirect share. The real risks are template-level: missing canonicals on 59% of URLs, invalid head markup on 26 pages, and title and meta length across about half the site. Each is one fix applied to many pages.
+<b>Plays</b>
+Ship a template fix for canonicals and head markup, then a title and meta rewrite for the top pages by impressions, then a 3xx and 4xx internal link clean-up. Re-crawl after each release.</div>
 </section>
 
 <section id="plan">
-<h2>8. Roadmap, owners and KPIs</h2>
+<h2>8. Roadmap and KPIs</h2>
 <div class="card scroll"><table>
-<tr><th>When</th><th>Action</th><th>Evidence</th><th>KPI</th></tr>
-<tr><td><span class="pri p1">Sprint 1</span></td><td>WAF allow-list for Ahrefs and AI bots; log-file check</td><td>14,390 URLs at 403; AI Mode −869</td><td>Clean audit; bot 200 rate</td></tr>
-<tr><td><span class="pri p1">Sprint 1</span></td><td>Recover the 402 lost top-3 keywords; refresh decayed URLs</td><td>Top 3 −402; organic −31.6K</td><td>+30K organic visits</td></tr>
-<tr><td><span class="pri p1">Sprint 1</span></td><td>Split branded drop by query in GSC; overlap test on position-1 paid terms</td><td>Branded −38K; paid cost +$142K</td><td>Paid cost −10-15%</td></tr>
-<tr><td><span class="pri p2">30-60 days</span></td><td>Answer-first blocks, tables, schema on top-cited pages; prompt tracker</td><td>2.2x AI lead; AI Mode loss</td><td>AI prompts 34.6K to 45K</td></tr>
-<tr><td><span class="pri p2">30-60 days</span></td><td>Head-term hubs and scalable templates; consolidate the sub-1K tail</td><td>Non-brand 6.4 vs 14.5 visits per keyword</td><td>Non-brand 120K to 180K</td></tr>
-<tr><td><span class="pri p2">30-60 days</span></td><td>Lift pos 4-10 quote and renew pages</td><td>Transactional 264K vs 489K</td><td>+40K transactional</td></tr>
-<tr><td><span class="pri p3">60-90 days</span></td><td>RTO and vehicle-info cluster tied to quotes</td><td>Gov competitors at 28M+ visits</td><td>+50K visits</td></tr>
-<tr><td><span class="pri p3">60-90 days</span></td><td>Link reclamation and data-led PR to hubs</td><td>−252 domains; homepage UR 17 vs 37</td><td>UR 30+; net ref. domains positive</td></tr>
-<tr><td><span class="pri p3">60-90 days</span></td><td>In-article quote CTAs; mobile CWV fixes</td><td>2.57 vs 4.46 pages per visit</td><td>3.5 pages per visit</td></tr>
+<tr><th>Action</th><th>Evidence</th><th>KPI</th></tr>
+<tr><td>Template fixes: canonicals, head markup, hreflang pairs</td><td>1,781 missing canonicals; 26 invalid heads</td><td>Canonical coverage 100%</td></tr>
+<tr><td>Whitelist Ahrefs; log-check Googlebot and AI bots</td><td>14,390 URLs 403 in Ahrefs</td><td>Clean Ahrefs audit</td></tr>
+<tr><td>Split GSC by brand / non-brand; recover lost top-3 terms</td><td>Top 3 −402; 75% branded</td><td>+30K organic visits</td></tr>
+<tr><td>Non-brand hubs and templates on commercial-CPC terms</td><td>$0.17 vs $0.93 value per visit</td><td>Value per visit $0.30</td></tr>
+<tr><td>Lift position 4-10 quote, renewal and comparison pages</td><td>Transactional last of 5</td><td>+40K transactional</td></tr>
+<tr><td>Answer-first content for AIO and AI Mode</td><td>AIO 19.5K vs 25.2K leader</td><td>AI prompts 34.6K to 45K</td></tr>
+<tr><td>Title and meta rewrite on top pages</td><td>47% of titles over 60 chars</td><td>CTR +10% on rewritten pages</td></tr>
+<tr><td>Prune and cluster the sub-1K tail; add quote modules</td><td>132 visits per page; 2.57 pages per visit</td><td>3.5 pages per visit</td></tr>
+<tr><td>Link reclamation and PR to hubs</td><td>−252 domains; homepage UR 17</td><td>UR 30+</td></tr>
+<tr><td>Paid cost-per-visit review and overlap pause-test</td><td>$0.80 vs $0.50-0.70</td><td>Cost per visit under $0.65</td></tr>
 </table></div>
 </section>
 
-<footer>Method notes: Ahrefs traffic and value are modeled estimates. Digit is filtered to India; Acko is all locations (99.3% India), so the difference is small. Derived metrics (visits per keyword, branded share, cost per visit, page counts by traffic band) are my calculations from the export. Items labelled Diagnosis are hypotheses to validate in GSC, GA4, server logs and Ads, not confirmed causes.</footer>
+<footer>Data notes: Ahrefs figures are modeled estimates. Digit, ICICI and Star are India-filtered; Acko and HDFC ERGO are all locations (98-99% India). Acko and Digit exports are dated 11 Dec, the other three 14 Dec. Star Health is a health-only insurer, so its traffic is not like-for-like with multi-line insurers. Derived metrics (value per visit, brand share, traffic per page, growth %) are my calculations. Targets in the roadmap are my estimates, and Diagnosis items are hypotheses to validate in GSC, GA4, server logs and Ads.</footer>
 </main>
 <script>
-var D='var(--dg)',A='var(--ac)';
-function fmt(n){return n>=1e6?(n/1e6).toFixed(1)+'M':n>=1000?(n/1000).toFixed(n>=1e5?0:1).replace('.0','')+'K':''+n}
-function bars(title,sub,rows){
-  var h='<h3>'+title+'</h3>'+(sub?'<div class="note">'+sub+'</div>':'');
-  rows.forEach(function(r){
-    var m=Math.max(r[1],r[2]);
-    h+='<div class="row"><div class="lbl"><span>'+r[0]+'</span><span class="note">'+(r[3]||'')+'</span></div>'+
-    '<div class="bar" title="Digit"><i style="width:'+(r[1]/m*100)+'%;background:'+D+'"></i></div>'+
-    '<div class="bar" title="Acko"><i style="width:'+(r[2]/m*100)+'%;background:'+A+'"></i></div>'+
-    '<div class="note"><i class="dot dg"></i>'+(r[4]||fmt(r[1]))+' &nbsp; <i class="dot ac"></i>'+(r[5]||fmt(r[2]))+'</div></div>';
-  });
-  return h;
-}
-function $(id){return document.getElementById(id)}
-var hero=[['AI prompts','34.6K','15.6K','win'],['Organic traffic','476K','658K','lose'],['Top-3 keywords','15.2K','6.3K','win'],['Referring domains','5.8K','4.1K','win'],['All-channel visits','305K','703K','lose'],['Est. paid cost','$201K','$111K','lose']];
-$('hero').innerHTML=hero.map(function(h){return '<div class="card"><div class="note">'+h[0]+'</div><div class="big" style="color:'+D+'">'+h[1]+'</div><div class="note"><i class="dot ac"></i>Acko '+h[2]+' · <span class="'+h[3]+'">'+(h[3]=='win'?'Digit ahead':'Digit behind')+'</span></div></div>'}).join('');
-$('aiTotal').innerHTML=bars('All platforms','Prompts citing the site',[['All AI platforms',34600,15600,'+2.4K vs −726'],['AI Overviews',19500,7300,'+1.6K vs −8']]);
-$('aiPlat').innerHTML=bars('By platform','Prompts',[['Perplexity',5900,2300,'+589 vs −520'],['AI Mode',4000,2100,'−869 vs −744'],['ChatGPT',2000,1500,'+770 vs +474'],['Gemini',1700,1200,'+292 vs +80'],['Copilot (paused)',1500,1100,'−9 vs −8']]);
-$('orgBars').innerHTML=bars('Keywords and traffic','Estimated, monthly',[['Organic keywords',30000,24100,'+161 vs −1.4K'],['Top-3 keywords',15200,6300,'−402 vs −548'],['Organic traffic',476000,658000,'−31.6K vs −143K'],['Non-branded traffic',119900,215500,'+6.4K vs −57.1K'],['Branded traffic',356500,442400,'−38K vs −85.9K']]);
-$('intent').innerHTML=bars('Traffic by search intent','Estimated visits',[['Informational',455700,643000],['Transactional',264400,489000],['Commercial',271500,371100],['Navigational',221000,366100],['Local',51400,36900]]);
-$('pgConc').innerHTML=bars('Share of ranking pages','Percent of pages vs traffic share by traffic band',[['Pages with zero traffic',23.6,17.7,'',  '23.6%','17.7%'],['Pages with 1-1,000 visits',75.2,79.8,'','75.2%','79.8%'],['Pages with 10,001+ visits',0.1,0.5,'','0.1%','0.5%']]);
-$('pgInfo').innerHTML='<h3>Traffic share of the top band</h3><div class="note">Share of organic traffic from pages with 10,001+ visits</div><div class="big" style="color:'+D+'">51.9%</div><div class="note"><i class="dot ac"></i>Acko 67.7%. Both depend on a few pages. Digit has 3,611 ranking pages in total and Acko 1,823, so Digit has more breadth to build on.</div><div class="row"><div class="note">Digit page types: Article (largest), Listing, Landing. Site pages hold about 51% of traffic (the homepage and core pages).</div></div>';
-$('authBars').innerHTML=bars('Authority','',[['Domain Rating',72,72,'+1 vs −1'],['URL Rating',17,37],['Referring domains',5800,4100,'−252 vs −124'],['Followed ref. domains %',76.4,69.9,'','76.4%','69.9%']]);
-$('authInfo').innerHTML=bars('Backlink volume','Raw counts',[['Total backlinks',371000,2500000,'−522 vs +47.3K']])+'<div class="note">Acko\'s 2.5M backlinks: 99.8% have UR below 10, so volume is high but quality is low. Digit: 100% of 371K links also sit below UR 10, with only 85 above it. Neither site has links from UR 40+ pages.</div>';
-$('paidBars').innerHTML=bars('Paid search','Estimated, monthly',[['Paid traffic',251000,189000,'+170K vs +92.3K'],['Est. paid cost ($)',201000,111000,'+142K vs +53.9K','$201K','$111K'],['Paid keywords',292,304,'+109 vs +3'],['Ads',484,522,'+211 vs +31']]);
-$('paidInfo').innerHTML='<h3>Paid vs organic</h3><div class="note">Cost per paid visit</div><div class="big" style="color:'+D+'">$0.80</div><div class="note"><i class="dot ac"></i>Acko $0.59. Organic value: Digit $80.3K vs Acko $248K per month, so Acko earns about 3x more value from free traffic.</div>';
-$('engBars').innerHTML=bars('Engagement','Last 30 days',[['Visits',305000,703000,'+98.2K vs +51.7K'],['Unique visitors',287000,670000],['Page views',783000,3100000],['Pages per visit',2.57,4.46,'','2.57','4.46'],['Bounce rate %',40.7,35,'lower is better','40.7%','35.0%']]);
-$('engInfo').innerHTML='<h3>What this means</h3><div class="note">Visit duration</div><div class="big" style="color:'+D+'">6m 13s</div><div class="note"><i class="dot ac"></i>Acko 5m 44s. Traffic sources: Digit 19, Acko 47. Acko draws from more channels, so Digit has room to add referral, social and email traffic.</div>';
+var N=['Digit','Acko','HDFC ERGO','ICICI Lombard','Star Health'];
+function f(v,u){u=u||'';if(u=='%')return v+'%';var s=v>=1e6?(v/1e6).toFixed(1)+'M':v>=1000?(v/1000).toFixed(v>=1e5?0:1).replace('.0','')+'K':(v%1?v.toFixed(v<10?2:1).replace(/\.?0+$/,''):''+v);return u=='$'?'$'+s:u=='m'?s+' min':s}
+var M={
+ai:['AI prompts, all platforms',[34600,15600,17600,35100,36600]],aio:['Google AI Overviews',[19500,7300,9200,25200,25100]],aim:['Google AI Mode',[4000,2100,2100,5200,6000]],gpt:['ChatGPT',[2000,1500,1100,1500,940]],gem:['Gemini',[1700,1200,511,1100,756]],per:['Perplexity',[5900,2300,4300,1600,3300]],
+ot:['Organic traffic (est.)',[476000,658000,457000,567000,1000000]],ov:['Organic traffic value, $ per month',[80300,248000,424000,284000,375000],'$'],vpv:['Value per organic visit, $',[0.17,0.38,0.93,0.50,0.38],'$'],bs:['Branded share of organic traffic',[75,67,47,39,67],'%',1],nb:['Non-branded traffic',[119900,215500,241800,346400,347700]],nbk:['Non-brand visits per keyword',[6.4,14.5,28.4,12.4,12.0]],t3:['Top-3 keywords',[15200,6300,6600,20800,22100]],t3v:['Visits per top-3 keyword',[31,104,69,27,47]],oc:['Organic traffic change, last month %',[-6.2,-17.9,7.9,-8.9,-8.5],'%'],
+com:['Commercial traffic',[271500,371100,391000,373700,493300]],tra:['Transactional traffic',[264400,489000,334200,375600,496900]],inf:['Informational traffic',[455700,643000,443000,553600,1000000]],
+dr:['Domain Rating',[72,72,74,75,74]],ur:['Homepage URL Rating',[17,37,26,35,35]],rd:['Referring domains',[5800,4100,5900,5800,4200]],rdc:['Referring domains change',[-252,-124,-57,-29,-73]],
+pt:['Paid traffic (est.)',[251000,189000,411000,276000,140000]],pc:['Paid cost, $ per month',[201000,111000,399000,194000,69600],'$',1],cpv:['Cost per paid visit, $',[0.80,0.59,0.97,0.70,0.50],'$',1],ov10:['Paid keywords also in organic top 10',[49,132,368,445,256],'',1],
+vis:['All-channel visits',[305000,703000,425000,400000,213000]],vg:['Visit growth, last month %',[47.5,7.9,13,28.2,22],'%'],ppv:['Pages per visit',[2.57,4.46,2.60,3.01,3.76]],bou:['Bounce rate %',[40.7,35,41.2,36.9,46],'%',1],dur:['Visit duration',[6.2,5.7,8.1,7.4,8.1],'m'],tpp:['Organic visits per ranking page',[132,361,260,155,257]],zer:['Ranking pages with zero traffic %',[23.6,17.7,33.8,23.7,15.1],'%',1]};
+function rank(k){var m=M[k],v=m[1],lo=m[3],d=v[0];return 1+v.filter(function(x){return lo?x<d:x>d}).length}
+function card(k){var m=M[k],v=m[1],u=m[2]||'',lo=m[3],mx=Math.max.apply(null,v.map(Math.abs)),r=rank(k);
+var h='<div class="card"><h3>'+m[0]+'<span class="rk '+(r<=2?'g':r==3?'m':'x')+'">#'+r+' of 5</span></h3>';
+var o=v.map(function(x,i){return[x,i]}).sort(function(a,b){return lo?a[0]-b[0]:b[0]-a[0]});
+o.forEach(function(p){h+='<div class="r'+(p[1]==0?' d':'')+'"><span>'+N[p[1]]+'</span><div class="b"><i style="width:'+Math.max(2,Math.abs(p[0])/mx*100)+'%"></i></div><span>'+(p[0]>0&&(k=='oc'||k=='vg'||k=='rdc')?'+':'')+f(p[0],u)+'</span></div>'});
+return h+(lo?'<div class="note">Lower is better</div>':'')+'</div>'}
+function put(id,keys){document.getElementById(id).innerHTML=keys.map(card).join('')}
+put('g_ai',['ai','aio','aim','gpt','gem','per']);
+put('g_org',['ot','ov','vpv','bs','nb','nbk','t3','t3v','oc']);
+put('g_int',['com','tra','inf']);
+put('g_auth',['dr','ur','rd','rdc']);
+put('g_paid',['pt','pc','cpv','ov10']);
+put('g_eng',['vis','vg','ppv','bou','dur','tpp','zer']);
+var sk=['ai','aio','per','ot','vpv','bs','nb','com','tra','ur','rdc','cpv','ppv','tpp'];
+document.getElementById('score').innerHTML='<tr><th>Metric</th><th>Digit</th><th>Rank</th><th>Leader</th></tr>'+sk.map(function(k){var m=M[k],v=m[1],u=m[2]||'',lo=m[3],b=0;v.forEach(function(x,i){if(lo?x<v[b]:x>v[b])b=i});var r=rank(k);
+return '<tr><td>'+m[0]+'</td><td class="n">'+f(v[0],u)+'</td><td><span class="rk '+(r<=2?'g':r==3?'m':'x')+'" style="float:none">#'+r+'</span></td><td>'+(b==0?'Digit':N[b]+' '+f(v[b],u))+'</td></tr>'}).join('');
 </script>
 </body>
 </html>
